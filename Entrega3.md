@@ -1,5 +1,8 @@
 ## Modelo de datos de contenido
-![](https://github.com/IgancioRey/seia2018-Grupo7/blob/master/Modelo%20de%20datos.png)
+![](https://github.com/IgancioRey/seia2018-Grupo7/blob/master/ModeloDeCalse.png)
 
 ## Flujo de estados del contenido 
-![](https://github.com/IgancioRey/seia2018-Grupo7/blob/master/Flujo%20de%20estados%20del%20contenido.png)
+![](https://github.com/IgancioRey/seia2018-Grupo7/blob/master/DiagramaFEContenido.png)
+
+## Flujo de paginas del contenido 
+![](https://github.com/IgancioRey/seia2018-Grupo7/blob/master/DiagramaFPContenido.png)
