@@ -91,12 +91,23 @@ La motivación que nos llevó a elegir este proyecto es la necesidad que tenemos
   * **Nombre y apellido:** Juan Perez
 **Edad:** 20 años
 **Localidad de recidencia:** Rafaela
-**Ocupacion:** Estudiante.
+**Ocupacion:** Estudiante de Ingenieria en informatica.
 Juan Perez es un estudiante de Ingeniería en Informatica, de segundo año, que esta interesado, e ingresa al sitio, para poder adquirir informacion general acerca de la universidad. Juan ingresa a la aplicacion desde su computadora de escritorio todas las tardes antes de entrar a la Universidad.
 Este estudiante tiene como metas a largo plazo crear grupos de amigos desde la comunidad, para poder organizar "Eventos" para juntarse a estudiar.
-* Miembros del centro de estudiantes: Aquellos estudiantes encargados de centralizar necesidades generales para el resto de los estudiantes de la facultad. Cumplen el rol de administradores.
-* Futuros estudiantes: Son usuarios que pueden ingresar a la página para buscar información de las distintas carreras y de la universidad. Y, además, tienen la posibilidad de ver comentarios y puntos de vista del lado de los estudiantes.
+* **Nombre y apellido:** Lucia Ramirez
+**Edad:** 23 años
+**Localidad de recidencia:** Esperanza
+**Ocupacion:** Estudiante de abogacia.
+Lucia Ramirez es un estudiante de Abogacia que pertenece al centro de estudiantes. Actualmente se encuentra cursando el cuarto año de su carrea. Lucia ingresa al sitio, con el fin de poder compartir informacion con alumnos acerca de novedades del centro de estudiantes. Tambien esta interesada en conocer personas a traves de los foros que brinda la comunidad.
+Esta alumna ingresa a la pagian desde su notebook desde la Universidad.
+Este estudiante tiene como metas a largo plazo crear foros de materias, para poder compartir sus conocimientos con los demas compañeros.
 
+* **Nombre y apellido:** Martin Garcia
+**Edad:** 23 años
+**Localidad de recidencia:** Rafaela
+**Ocupacion:** Estudiante de turismo.
+Martin Garcia es un estudiante de Turismo que cursa su ultimo año de la carrera. Actualmente se encuentra trabajando en una empresa de turismo de Rafaela. Martin ingresa al sitio con el objetivo de poder ponerse en contacto con compañeros, y poder invitarlos a traves de "Eventos" a capacitaciones de turismo brindados por la empresa donde este trabaja.
+Esta alumno ingresa a la pagian desde la computadora de escritorio desde el trabajo.Y tiene como metas a largo plazo adquirir contacto con compañeros que ya no cursan con el.
 **4 - Escenarios de uso:**
 
 1. **Usuario logueado:** persona registrada y logueada en el sistema que ingresa al sitio para crear un tema sobre una materia en particular
