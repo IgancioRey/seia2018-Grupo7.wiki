@@ -108,6 +108,7 @@ Este estudiante tiene como metas a largo plazo crear foros de materias, para pod
 **Ocupacion:** Estudiante de turismo.
 Martin Garcia es un estudiante de Turismo que cursa su ultimo año de la carrera. Actualmente se encuentra trabajando en una empresa de turismo de Rafaela. Martin ingresa al sitio con el objetivo de poder ponerse en contacto con compañeros, y poder invitarlos a traves de "Eventos" a capacitaciones de turismo brindados por la empresa donde este trabaja.
 Esta alumno ingresa a la pagian desde la computadora de escritorio desde el trabajo.Y tiene como metas a largo plazo adquirir contacto con compañeros que ya no cursan con el.
+
 **4 - Escenarios de uso:**
 
 1. **Usuario logueado:** persona registrada y logueada en el sistema que ingresa al sitio para crear un tema sobre una materia en particular
