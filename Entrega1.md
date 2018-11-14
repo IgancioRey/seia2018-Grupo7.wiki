@@ -88,7 +88,12 @@ La motivación que nos llevó a elegir este proyecto es la necesidad que tenemos
 * Usuarios no logueados: Solo tendrán la posibilidad de leer contenido de las publicaciones. Pero no podrán comentar, subir ni descargar archivos.
 
 **Perfiles de usuarios:**
-* Estudiantes de la UCSE-DAR: Son las personas principales y a los cuales se encuentra destinada esta página. Son jóvenes de entre 17 y 30 años, con un manejo medio/alto de dispositivos tecnológicos.
+  * **Nombre y apellido:** Juan Perez
+**Edad:** 20 años
+**Localidad de recidencia:** Rafaela
+**Ocupacion:** Estudiante.
+Juan Perez es un estudiante de Ingeniería en Informatica, de segundo año, que esta interesado, e ingresa al sitio, para poder adquirir informacion general acerca de la universidad. Juan ingresa a la aplicacion desde su computadora de escritorio todas las tardes antes de entrar a la Universidad.
+Este estudiante tiene como metas a largo plazo crear grupos de amigos desde la comunidad, para poder organizar "Eventos" para juntarse a estudiar.
 * Miembros del centro de estudiantes: Aquellos estudiantes encargados de centralizar necesidades generales para el resto de los estudiantes de la facultad. Cumplen el rol de administradores.
 * Futuros estudiantes: Son usuarios que pueden ingresar a la página para buscar información de las distintas carreras y de la universidad. Y, además, tienen la posibilidad de ver comentarios y puntos de vista del lado de los estudiantes.
 
